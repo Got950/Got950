@@ -51,6 +51,7 @@ now:
 | [Grounded-or-not](https://github.com/Got950/Grounded-or-not) | Splits an AI answer into claims and checks each one against a reference doc |
 | [aangan-lap](https://github.com/Got950/aangan-lap) | Hindi and English voice agent for loan against property calls, tested over 21 scored calls |
 | [reviews-dashboard](https://github.com/Got950/reviews-dashboard) | Review analytics for four hotels: ratings week over week, trends, themes, and insights |
+| [voice-assistant](https://github.com/berithjeshurun/voice-assistant) | Contributed to Amy, a voice first multi-agent assistant: safety guard, roles and auth, logging, and CI |
 | [must_agent](https://github.com/Got950/must_agent) | Routes a task across agents, scores priority, recalls Chroma memory, and critiques the answer |
 | [Anchor](https://github.com/Got950/Anchor) | Answers support questions from product docs and tickets, with a chat UI and an eval harness |
 | [Email-Generation-Assistant](https://github.com/Got950/Email-Generation-Assistant) | Writes an email with a role, examples, and a self-check, then scores it on three metrics |
