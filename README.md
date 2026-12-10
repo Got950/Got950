@@ -36,17 +36,21 @@ now:
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=python%2Cts%2Cjs%2Chtml%2Ccss%2Cfastapi%2Cflask%2Creact%2Cnextjs%2Ctailwind%2Cvite%2Cnodejs%2Cexpress%2Cpostgres%2Cmysql%2Cmongodb%2Credis%2Cdocker%2Cnginx%2Cpytorch%2Csklearn%2Copencv%2Csupabase%2Cthreejs%2Caws%2Cterraform%2Cgithubactions%2Cvercel&theme=dark&perline=14" />
-    <img alt="Python, TypeScript, JavaScript, HTML, CSS, FastAPI, Flask, React, Next.js, Tailwind, Vite, Node.js, Express, Postgres, MySQL, MongoDB, Redis, Docker, Nginx, PyTorch, scikit-learn, OpenCV, Supabase, Three.js, AWS, Terraform, GitHub Actions, Vercel" src="https://skillicons.dev/icons?i=python%2Cts%2Cjs%2Chtml%2Ccss%2Cfastapi%2Cflask%2Creact%2Cnextjs%2Ctailwind%2Cvite%2Cnodejs%2Cexpress%2Cpostgres%2Cmysql%2Cmongodb%2Credis%2Cdocker%2Cnginx%2Cpytorch%2Csklearn%2Copencv%2Csupabase%2Cthreejs%2Caws%2Cterraform%2Cgithubactions%2Cvercel&theme=light&perline=14" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=python%2Cts%2Cjs%2Chtml%2Ccss%2Cfastapi%2Cflask%2Creact%2Cnextjs%2Ctailwind%2Cvite%2Cnodejs%2Cexpress%2Cpostgres%2Cmysql%2Cmongodb%2Credis%2Cdocker%2Cnginx%2Cpytorch%2Ctensorflow%2Csklearn%2Copencv%2Csupabase%2Cthreejs%2Caws%2Cterraform%2Cgithubactions%2Cvercel&theme=dark&perline=15" />
+    <img alt="Python, TypeScript, JavaScript, HTML, CSS, FastAPI, Flask, React, Next.js, Tailwind, Vite, Node.js, Express, Postgres, MySQL, MongoDB, Redis, Docker, Nginx, PyTorch, TensorFlow, scikit-learn, OpenCV, Supabase, Three.js, AWS, Terraform, GitHub Actions, Vercel" src="https://skillicons.dev/icons?i=python%2Cts%2Cjs%2Chtml%2Ccss%2Cfastapi%2Cflask%2Creact%2Cnextjs%2Ctailwind%2Cvite%2Cnodejs%2Cexpress%2Cpostgres%2Cmysql%2Cmongodb%2Credis%2Cdocker%2Cnginx%2Cpytorch%2Ctensorflow%2Csklearn%2Copencv%2Csupabase%2Cthreejs%2Caws%2Cterraform%2Cgithubactions%2Cvercel&theme=light&perline=15" />
   </picture>
 </p>
 
-<p align="center">LangChain, LangGraph, CrewAI, OpenAI, Claude, GPT-4.1, Groq, Gemini, Qwen, Ollama, MCP, Chroma, Qdrant, pgvector, FAISS, Pinecone, sentence-transformers, Hugging Face, TrOCR, YOLO, PaddleOCR, MediaPipe, Celery, n8n, Power Automate, Streamlit, SQLAlchemy, Clerk, NumPy, Plotly, Pillow, pytest, Alembic</p>
+<p align="center">LangChain, LangGraph, CrewAI, OpenAI, Claude, GPT-4.1, Groq, Gemini, Qwen, Ollama, MCP, Chroma, Qdrant, pgvector, FAISS, Pinecone, sentence-transformers, Hugging Face, TrOCR, YOLO, PaddleOCR, MediaPipe, MobileNetV2, TFLite, ONNX, Bolna, Sarvam, Celery, n8n, Power Automate, Streamlit, SQLAlchemy, Clerk, Zod, Recharts, TanStack Query, NumPy, Plotly, Pillow, pytest, Vitest, Playwright, Alembic</p>
 
 ## Things I worked on
 
 | Project | What it does |
 | --- | --- |
+| [Carspect](https://github.com/Got950/Carspect-) | Tells which side of the car a photo shows, so each dent lands on the right panel. Runs on a phone in 2.4 MB |
+| [Grounded-or-not](https://github.com/Got950/Grounded-or-not) | Splits an AI answer into claims and checks each one against a reference doc |
+| [aangan-lap](https://github.com/Got950/aangan-lap) | Hindi and English voice agent for loan against property calls, tested over 21 scored calls |
+| [reviews-dashboard](https://github.com/Got950/reviews-dashboard) | Review analytics for four hotels: ratings week over week, trends, themes, and insights |
 | [must_agent](https://github.com/Got950/must_agent) | Routes a task across agents, scores priority, recalls Chroma memory, and critiques the answer |
 | [Anchor](https://github.com/Got950/Anchor) | Answers support questions from product docs and tickets, with a chat UI and an eval harness |
 | [Email-Generation-Assistant](https://github.com/Got950/Email-Generation-Assistant) | Writes an email with a role, examples, and a self-check, then scores it on three metrics |
